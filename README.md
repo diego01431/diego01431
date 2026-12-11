@@ -16,3 +16,7 @@
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+## Sobre meu trabalho
+
+Buscando evoluir constantemente na programação, desenvolver projetos e aprimorar minhas habilidades em desenvolvimento de software.
